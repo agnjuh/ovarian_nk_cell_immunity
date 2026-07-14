@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Conda
+.env
+.venv
+.python-version
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Snakemake
+.snakemake/
+
+# Logs
+*.log
+
+# Data
+data/raw/*
+!data/raw/.gitkeep
+
+data/metadata/*
+!data/metadata/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Results
+results/*
+!results/.gitkeep
+
+figures/*
+!figures/.gitkeep
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Graphviz
+*.dot
+
+# Generated PDFs
+*.pdf

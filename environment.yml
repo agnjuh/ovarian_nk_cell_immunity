@@ -1,0 +1,30 @@
+name: ovarian_nk_cell_immunity
+
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - ipykernel
+
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+
+  - scanpy
+  - anndata
+
+  - scikit-learn
+
+  - seaborn
+
+  - statsmodels
+
+  - pip
+
+  - pip:
+      - harmonypy
+      - scrublet

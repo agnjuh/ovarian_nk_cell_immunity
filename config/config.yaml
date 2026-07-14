@@ -1,0 +1,30 @@
+project:
+  name: ovarian_nk_cell_immunity
+
+dataset:
+  accession: GSE318490
+  raw_dir: data/raw/GSE318490
+  processed_dir: data/processed
+  metadata_dir: data/metadata
+  samples:
+    - sp1rna
+    - sp2rna
+    - sp3rna
+    - sp4rna
+    - sp5rna
+    - sp6rna
+    - sp7rna
+    - sp8rna
+    - sp9rna
+    - sp10rna
+
+qc:
+  min_genes: 200
+  max_genes: 7000
+  max_mito_percent: 20
+
+preprocessing:
+  n_top_genes: 3000
+  n_pcs: 50
+  n_neighbors: 15
+  leiden_resolution: 0.8
