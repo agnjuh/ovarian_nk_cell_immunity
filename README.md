@@ -1,6 +1,6 @@
 # Ovarian NK cell immunity
 
-A reproducible single-cell RNA-sequencing workflow for characterising lymphoid populations and natural killer cell states in high-grade serous ovarian cancer using Scanpy, Harmony and Snakemake.
+A modular single-cell RNA-seq workflow for hierarchical lymphoid annotation, natural killer cell state analysis and functional programme profiling in high-grade serous ovarian cancer.
 
 ## Overview
 
