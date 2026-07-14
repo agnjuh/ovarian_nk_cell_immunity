@@ -1,0 +1,127 @@
+T_NK:
+  - PTPRC
+  - CD3D
+  - CD3E
+  - TRAC
+  - CD4
+  - IL7R
+  - CD8A
+  - CD8B
+  - NKG7
+  - GNLY
+  - KLRD1
+  - NCR1
+  - PRF1
+  - GZMB
+  - XCL1
+  - XCL2
+  - TRDC
+  - FCGR3A
+  - KLRC1
+  - KLRC2
+  - KLRB1
+  - KIT
+
+B_plasma:
+  - MS4A1
+  - CD79A
+  - CD37
+  - CD74
+  - CD22
+  - CD19
+  - MZB1
+  - JCHAIN
+  - SDC1
+  - XBP1
+  - IGKC
+  - IGHG1
+  - IGHA1
+
+Myeloid:
+  - LYZ
+  - TYROBP
+  - LST1
+  - FCER1G
+  - CTSS
+  - FCN1
+  - VCAN
+  - S100A8
+  - S100A9
+  - C1QA
+  - C1QB
+  - C1QC
+  - APOE
+  - GPNMB
+  - SPP1
+  - CD68
+  - HLA-DRA
+  - CD1C
+  - CLEC10A
+  - CLEC9A
+  - XCR1
+
+Stromal:
+  - COL1A1
+  - COL1A2
+  - COL3A1
+  - DCN
+  - LUM
+  - PDGFRA
+  - PDGFRB
+  - RGS5
+  - CSPG4
+  - MCAM
+  - ACTA2
+  - TAGLN
+  - MYH11
+  - RBP1
+  - CTHRC1
+  - MMP11
+  - VCAN
+  - FAP
+
+Endothelial:
+  - PECAM1
+  - VWF
+  - EMCN
+  - KDR
+  - ENG
+  - RAMP2
+  - CLDN5
+  - CCL21
+  - MMRN1
+  - PDPN
+  - LYVE1
+
+Epithelial_mesothelial:
+  - EPCAM
+  - TACSTD2
+  - KRT8
+  - KRT18
+  - KRT19
+  - KRT7
+  - WFDC2
+  - MUC16
+  - CLDN3
+  - PAX8
+  - FOXJ1
+  - UPK3B
+  - MSLN
+  - CALB2
+  - WT1
+
+Mast:
+  - TPSAB1
+  - TPSB2
+  - CPA3
+  - KIT
+  - HDC
+  - MS4A2
+
+Cycling:
+  - MKI67
+  - TOP2A
+  - UBE2C
+  - TYMS
+  - STMN1
+  - TUBB
