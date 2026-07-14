@@ -1,0 +1,76 @@
+programs:
+  cytotoxicity:
+    - NKG7
+    - GNLY
+    - PRF1
+    - GZMB
+    - FGFBP2
+    - CTSW
+    - XCL1
+    - XCL2
+
+  interferon_response:
+    - STAT1
+    - IFI6
+    - IFIT1
+    - IFIT2
+    - IFIT3
+    - ISG15
+    - MX1
+    - RSAD2
+
+  antigen_presentation:
+    - HLA-DRA
+    - HLA-DRB1
+    - HLA-DPA1
+    - HLA-DPB1
+    - CD74
+    - B2M
+    - HLA-E
+
+  inhibitory_activation:
+    - HAVCR2
+    - TIGIT
+    - PDCD1
+    - LAG3
+    - ENTPD1
+    - TOX
+
+  kir_maturation:
+    - KIR2DL1
+    - KIR2DL3
+    - KIR2DL4
+    - KIR3DL1
+    - KLRC1
+    - KLRC2
+    - IL2RB
+
+  tissue_residency:
+    - ZNF683
+    - CXCR6
+    - ITGAE
+    - CD69
+
+  chemotaxis:
+    - CXCR3
+    - CXCR4
+    - CXCR6
+    - CCL5
+    - XCL1
+    - XCL2
+
+  activation:
+    - IFNG
+    - TNF
+    - CD69
+    - FOS
+    - JUN
+    - NFKBIA
+
+analysis:
+  compartment_column: lymphoid_compartment
+  compartment_value: NK
+  state_column: lymphoid_cell_type
+  sample_column: sample_id
+  minimum_genes_per_program: 3
+  random_seed: 0

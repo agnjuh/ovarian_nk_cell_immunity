@@ -1,0 +1,103 @@
+programs:
+  cytotoxicity:
+    - NKG7
+    - GNLY
+    - PRF1
+    - GZMB
+    - GZMH
+    - CTSW
+    - FGFBP2
+    - CCL5
+
+  interferon_response:
+    - STAT1
+    - IFI6
+    - IFIT1
+    - IFIT2
+    - IFIT3
+    - ISG15
+    - MX1
+    - RSAD2
+
+  antigen_presentation:
+    - HLA-DRA
+    - HLA-DRB1
+    - HLA-DPA1
+    - HLA-DPB1
+    - CD74
+    - B2M
+
+  inhibitory_activation:
+    - PDCD1
+    - LAG3
+    - HAVCR2
+    - TIGIT
+    - CTLA4
+    - TOX
+    - ENTPD1
+
+  treg_identity:
+    - FOXP3
+    - IL2RA
+    - IKZF2
+    - TNFRSF18
+    - CTLA4
+    - TIGIT
+    - LAYN
+
+  cd4_memory_helper:
+    - IL7R
+    - CCR7
+    - LTB
+    - MAL
+    - KLF2
+    - CD40LG
+    - ICOS
+
+  tissue_residency:
+    - ZNF683
+    - CXCR6
+    - ITGAE
+    - CD69
+    - RGS1
+
+  gamma_delta_innate_like:
+    - TRDC
+    - TRGC1
+    - TRGC2
+    - KLRD1
+    - XCL1
+    - XCL2
+    - FCER1G
+
+  ilc_like:
+    - KIT
+    - IL7R
+    - KLRB1
+    - RORA
+    - GATA3
+    - AREG
+    - TMIGD2
+
+  proliferation:
+    - MKI67
+    - TOP2A
+    - UBE2C
+    - TYMS
+    - STMN1
+    - NUSAP1
+
+  immediate_early_activation:
+    - FOS
+    - JUN
+    - JUNB
+    - DUSP1
+    - NFKBIA
+    - NR4A1
+
+analysis:
+  state_column: lymphoid_cell_type
+  compartment_column: lymphoid_compartment
+  exclude_column: exclude_from_downstream
+  minimum_genes_per_program: 3
+  random_seed: 0

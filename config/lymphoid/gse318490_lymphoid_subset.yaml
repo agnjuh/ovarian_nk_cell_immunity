@@ -1,0 +1,19 @@
+included_cell_types:
+  - CD4_T_cell
+  - CD8_T_cell
+  - NK_gamma_delta_T_like
+  - T_NK_lymphocyte_ambiguous
+  - ILC_like_cell
+
+included_clusters:
+  - "13"
+
+subset:
+  minimum_cells_per_sample: 10
+
+preprocessing:
+  n_top_genes: 3000
+  n_pcs: 40
+  n_neighbors: 15
+  leiden_resolution: 0.8
+  harmony_iterations: 20
