@@ -247,10 +247,12 @@ Functional score heatmaps show relative programme differences. Matrix plots gene
 
 ## Citation
 
-Dataset:
+If you use this repository, please cite:
 
-**GSE318490**, NCBI Gene Expression Omnibus.
+Juhász, A. J. (2026). *Ovarian NK Cell Immunity* [Computer software]. GitHub. https://github.com/agnjuh/ovarian_nk_cell_immunity
 
+Dataset analysed:
 
+Edsgärd, D., et al. (2025). *GSE318490*. NCBI Gene Expression Omnibus. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318490
 
 
