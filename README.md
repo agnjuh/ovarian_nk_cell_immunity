@@ -2,6 +2,8 @@
 
 A modular single-cell RNA-seq workflow for hierarchical lymphoid annotation, natural killer cell state analysis and functional programme profiling in high-grade serous ovarian cancer.
 
+An extended analysis incorporating an endometriosis scRNA-seq cohort (GSE179640), cross-dataset comparison of NK-cell functional programmes, shared-gene-space sensitivity analysis and marker validation is available on the [`add_endometriosis` branch](https://github.com/agnjuh/ovarian_nk_cell_immunity/tree/add_endometriosis).
+
 ## Overview
 
 Natural killer cells are central components of anti-tumour immunity, but their transcriptional diversity within the ovarian tumour microenvironment remains incompletely understood. This repository implements a modular single-cell RNA-seq workflow for quality control, Harmony integration, hierarchical cell annotation, lymphoid subset refinement, NK-state analysis and functional programme scoring.
